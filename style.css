@@ -772,6 +772,16 @@ ul {
     font-size: 0.9rem;
 }
 
+.footer-contact p.footer-address {
+    align-items: flex-start;
+    line-height: 1.6;
+}
+
+.footer-contact p.footer-address i {
+    margin-top: 0.25rem;
+    flex-shrink: 0;
+}
+
 .footer-contact i {
     color: var(--clr-gold);
 }
@@ -1059,6 +1069,13 @@ ul {
     .footer-contact p {
         justify-content: center;
         font-size: 0.85rem;
+    }
+
+    .footer-contact p.footer-address {
+        text-align: left;
+        max-width: 340px;
+        margin-left: auto;
+        margin-right: auto;
     }
 
     .footer-bottom {
